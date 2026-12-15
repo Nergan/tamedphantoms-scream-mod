@@ -1,4 +1,4 @@
-<!-- Копия. Источник: agent-rules/tree/minecraft/mods/tamed phantoms/tamedphantoms-scream-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
+<!-- Копия. Источник: agent-rules/profiles/nergan/tree/minecraft/mods/tamed phantoms/tamedphantoms-scream-mod/AGENTS.md. Правь источник, затем запусти `ws sync`. -->
 # Tamed Phantoms: Scream — инструкции для AI-агентов
 
 Аддон Minecraft 1.21.1 и 26.3 для NeoForge и Fabric к `tamedphantoms-mod`: крик в самозащите, в игре, в полнолуние и с незанятой клавиши крика. Общие правила — `../../AGENTS.md`. Раскладка как у родителя: общий код в `src/main`, NeoForge в `src/neoforge`, Fabric в проекте `fabric/`. Сборка 26.3 — отдельный проект `versions/26.3`.
@@ -39,6 +39,6 @@
 
 ## Craft Anything
 
-См. `agent-rules/skills/craft-anything/SKILL.md`.
+См. `agent-rules/profiles/nergan/skills/craft-anything/SKILL.md`.
 
 Аддон крика. Родитель — исходник `tamedphantoms-mod`, его jar не вскрывать. Версия аддона и jar родителя на релизе сверяются как в разделе актуализации, не отчётом инструмента. Deep выключен. Новую сборку аддона в `Documents/Craft Anything` не уводить.
